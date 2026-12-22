@@ -1,6 +1,6 @@
 ### Eng. Mohammed Alwahedi (AboMayyas) | م. محمد الواحدي (أبوميّاس)
 
-**Mechatronics & Energy Engineer | Application Developer**
+**Mechatronics & Energy Engineer | Application Developer by AI**
 
 I'm Mohammed Alwahedi (محمد الواحدي), a Mechatronics and Energy Engineer with an interest in application development and practical technology solutions.
 
